@@ -34,7 +34,9 @@
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:orientation="vertical" />
+                    android:orientation="vertical" >
+
+                </LinearLayout>
             </androidx.cardview.widget.CardView>
 
             <LinearLayout
@@ -44,7 +46,7 @@
                 android:orientation="vertical">
 
                 <Button
-                    android:id="@+id/btnComprar"
+                    android:id="@+id/btnCalcular"
                     android:layout_width="250dp"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
@@ -75,8 +77,65 @@
             android:gravity="center"
             android:text="Sabor E Brasa"
             android:textColor="#C6A25C"
-            android:textSize="18sp"
+            android:textSize="24sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtExtrato2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="155dp"
+            android:text="Consumo Total R$:"
+            android:textColor="#C6A25C"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtExtrato3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="190dp"
+            android:text="Couvert artístico R$:"
+            android:textColor="#C6A25C"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtExtrato4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="225dp"
+            android:text="Dividir conta por:"
+            android:textColor="#C6A25C"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtConsumo"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="150dp"
+            android:ems="10"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edtCouvert"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="185dp"
+            android:ems="10"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edtDividir"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="220dp"
+            android:ems="10"
+            android:inputType="number" />
 
     </FrameLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

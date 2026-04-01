@@ -28,7 +28,7 @@ public class TelaResultado extends AppCompatActivity {
             return insets;
         });
         btnInicio = findViewById(R.id.btnInicio);
-        btnComprar = findViewById(R.id.btnComprar);
+        btnComprar = findViewById(R.id.btnNovopedido);
         txtExtrato = findViewById(R.id.txtExtrato);
         txtConta = findViewById(R.id.txtValorConta);
 
@@ -49,7 +49,7 @@ public class TelaResultado extends AppCompatActivity {
         btnComprar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                it = new Intent(getApplicationContext(),TelaPIzza.class);
+                it = new Intent(getApplicationContext(), TelaCalculo.class);
                 startActivity(it);
             }
         });
